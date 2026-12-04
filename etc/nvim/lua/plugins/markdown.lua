@@ -1,8 +1,8 @@
 return {
     'MeanderingProgrammer/render-markdown.nvim',
-    tag = "v8.14.0",
-    opts = {},
-    -- dependencies = { 'nvim-treesitter/nvim-treesitter', 'echasnovski/mini.nvim' }, -- if you use the mini.nvim suite
-    -- dependencies = { 'nvim-treesitter/nvim-treesitter', 'echasnovski/mini.icons' }, -- if you use standalone mini plugins
+    tag = "v8.15.0",
+    opts = {
+      file_types = { 'markdown', 'Avante' },
+    },
      dependencies = { 'nvim-treesitter/nvim-treesitter', 'nvim-tree/nvim-web-devicons' }, -- if you prefer nvim-web-devicons
 }

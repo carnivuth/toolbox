@@ -16,6 +16,9 @@ vim.keymap.set('n', '<Leader>k', '<cmd>bprevious<cr>')
 vim.keymap.set('n', '<Leader>gg', '<cmd>LazyGit<cr>')
 vim.keymap.set('i', 'jj', '<Esc>')
 
+-- avante binds
+vim.keymap.set('n', '<Leader>A', '<cmd>AvanteAsk<cr>')
+
 -- keep cursor on center when scrolling files
 vim.keymap.set('n', '<Leader>n', 'nzz')
 vim.keymap.set('n', '<Leader>N', 'Nzz')

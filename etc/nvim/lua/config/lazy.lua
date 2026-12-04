@@ -21,6 +21,9 @@ vim.opt.rtp:prepend(lazypath)
 
 -- Setup lazy.nvim
 require("lazy").setup({
+   git = {
+    timeout = 6000, -- increase the limit to 600 seconds (10 minutes)
+  },
   spec = {
     -- import your plugins
     { import = "plugins" },
