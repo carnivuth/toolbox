@@ -7,6 +7,7 @@ vim.g.maplocalleader = "\\"
 require("config.lazy")
 require("config.filetypes")
 require("config.keymaps")
+require("config.commands")
 require("config.autocmds")
 
 -- hugo custom commands
