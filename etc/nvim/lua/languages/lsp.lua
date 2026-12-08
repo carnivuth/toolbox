@@ -2,6 +2,7 @@
 local lsps = {
 
     { "bashls" },
+    { "clangd" },
     { "html" },
     { "terraformls" },
     { "gopls" },

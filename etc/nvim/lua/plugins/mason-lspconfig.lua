@@ -3,6 +3,7 @@ return {
   tag = "v2.3.0",
   opts={
     ensure_installed= {
+      "clangd",
       "vimls",
       "ansiblels",
       "gopls",
