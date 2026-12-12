@@ -66,3 +66,4 @@ alias sss='sssh.sh'
 eval "$(starship init bash)"
 # direnv integration
 eval "$(direnv hook bash)"
+export MENU_BACKEND='fzf --prompt'
