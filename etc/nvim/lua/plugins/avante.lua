@@ -16,6 +16,10 @@ return {
     instructions_file = "avante.md",
     -- for example
     provider = "copilot",
+    system_prompt = (function()
+      local lines = vim.fn.readfile(vim.fn.expand("~/.config/nvim/prompts/avante.txt"))
+      return table.concat(lines, "\n")
+    end)(),
     providers = {
     },
     mode = "legacy",
