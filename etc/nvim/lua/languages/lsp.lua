@@ -6,6 +6,7 @@ local lsps = {
     { "html" },
     { "terraformls" },
     { "gopls" },
+    { "groovyls" },
     { "eslint" },
     { "dockerls" },
     { "docker_compose_language_service" },
