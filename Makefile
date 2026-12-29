@@ -23,6 +23,11 @@ $(HOME)/.bashrc:
 	touch $@
 	grep -qxF 'source $$HOME/.config/toolbox/bash_integration.sh' $@ || echo '$$HOME/.config/toolbox/bash_integration.sh' >> $@
 
+$(HOME)/.ssh/config:
+	mkdir -p "$(HOME)/.ssh"
+	touch "$(HOME)/.ssh/config"
+	grep -qxF 'Include ~/.config/ssh/config' $@ || echo  "Include ~/.config/ssh/config" >> $@
+
 $(HOME)/.config/tmux/plugins/tpm:
 	git clone "https://github.com/tmux-plugins/tpm" $@
 
@@ -41,7 +46,7 @@ plugins:
 
 hooks: .git/hooks/post-merge
 
-install: deps links tpm plugins $(HOME)/.bashrc hooks
+install: deps links tpm plugins $(HOME)/.bashrc $(HOME)/.ssh/config hooks
 
 clean:
 	rm -rf "$(HOME)/.vim/plugged"
