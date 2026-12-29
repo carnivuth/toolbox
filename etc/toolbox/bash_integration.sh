@@ -10,9 +10,7 @@ export MANPAGER="nvim +Man! "
 export EDITOR="nvim"
 
 # set fzf default command
-export FZF_DEFAULT_COMMAND='rg "" -l '
-
-# set fzf default options
+export FZF_DEFAULT_COMMAND='rg "" -l ' # set fzf default options
 export FZF_DEFAULT_OPTS=" \
 --color=bg+:#313244,bg:#1e1e2e,spinner:#f5e0dc,hl:#f38ba8 \
 --color=fg:#cdd6f4,header:#f38ba8,info:#cba6f7,pointer:#f5e0dc \
@@ -67,3 +65,10 @@ eval "$(starship init bash)"
 # direnv integration
 eval "$(direnv hook bash)"
 export MENU_BACKEND='fzf --prompt'
+
+# import fzf integration
+eval  "$(fzf --bash)"
+
+alias pacman='pacman --color=auto'
+alias update='sudo pacman -Syu --noconfirm && sudo pacman -Rns $(sudo pacman -Qdtq) --noconfirm && sudo pacman -Sc --noconfirm'
+alias open='gio open'
