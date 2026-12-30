@@ -70,5 +70,5 @@ export MENU_BACKEND='fzf --prompt'
 eval  "$(fzf --bash)"
 
 alias pacman='pacman --color=auto'
-alias update='sudo pacman -Syu --noconfirm && sudo pacman -Rns $(sudo pacman -Qdtq) --noconfirm && sudo pacman -Sc --noconfirm'
+alias update='sudo pacman -Syu --noconfirm && sudo pacman -Sc --noconfirm'
 alias open='gio open'
