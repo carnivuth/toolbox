@@ -1,12 +1,18 @@
 # homelab
-Host torterra torterra.carnivuth.org
-  hostname torterra.carnivuth.org
+Host torterra.carnivuth.org
   User matteo
-  IdentityFile ~/.ssh/id_matteo
+  hostname torterra.carnivuth.org
   DynamicForward 40034
 
-Host torterra.local.carnivuth.org
+Host garchomp.local.carnivuth.org
   User matteo
+  hostname garchomp.local.carnivuth.org
+
+Host staraptor.local.carnivuth.org
+  User admin
+  hostname staraptor.local.carnivuth.org
+
+Host *.carnivuth.org *.local.carnivuth.org
   ServerAliveInterval=15
   IdentityFile ~/.ssh/id_matteo
 
